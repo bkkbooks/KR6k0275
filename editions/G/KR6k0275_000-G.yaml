@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6k0275/g/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 律鈔宗要隨講別錄
+  edition:
+    short: g
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/G/G104/G104n2260.xml
+    old_id: G104n2260
+hash: sha256:cadefcfe35479dc03a3183012f9a6a7594a87d305a559903f9236797818a952a

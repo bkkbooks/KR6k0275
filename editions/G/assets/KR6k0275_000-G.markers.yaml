@@ -1,0 +1,9 @@
+canonical_identifier: bkk:krp/KR6k0275/G/v1/markers/0
+seq: 0
+markers:
+  front:
+  - {type: page-break, offset: 0, content: '', id: KR6k0275_G_000-0455a, ed: G, 'n': 0455a, source_xml_id: G104.2260.0455a}
+  - {type: line-break, offset: 0, content: '', id: KR6k0275_G_000-0455a01, ed: G, 'n': 0455a01}
+  body: []
+  back: []
+hash: sha256:41d1e6ea08c24ebb06df8ce2852fdb793c99fc208c7ea28d03495bf90efc46f2
