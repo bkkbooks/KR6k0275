@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6k0275/v1
 canonical_location: https://kanripo.org/bkk/KR6k0275/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 律鈔宗要隨講別錄
   source:
@@ -19,10 +19,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0275_000.yaml, hash: 'sha256:cadefcfe35479dc03a3183012f9a6a7594a87d305a559903f9236797818a952a'}
-  - {seq: 1, filename: KR6k0275_001.yaml, hash: 'sha256:f46c0d74877dc186cc79f02cca6bff427f79169cca2ac57c9a25500d36116e15'}
+  - {seq: 1, filename: KR6k0275_001.yaml, hash: 'sha256:f84227f7292f3f0efc83f9a973f3d342bd9ecc83de964224d38e1d4c338cbaf3'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6k0275_000.markers.yaml, hash: 'sha256:7117b8007acc76159ba8df43382c99d2d1086858969d31b1ebdf004214ab730f'}
-  - {seq: 1, role: markers, filename: assets/KR6k0275_001.markers.yaml, hash: 'sha256:df424a8362b7b2d649a782339d06c8b6dfc72abdf3caeaa1f1fd9c7609330950'}
+  - {seq: 1, role: markers, filename: assets/KR6k0275_001.markers.yaml, hash: 'sha256:517d88ac166109b8d916f47c3916f851f2709bddb67ff2ad748f2e1a034e7d47'}
 table_of_contents:
 - ref:
     seq: 1
@@ -154,4 +154,7 @@ table_of_contents:
   label: 十
   type: mulu
   level: 1
-hash: sha256:96fd2435c06c04b428a316f269b57ff77a2ef73e8d747eff9977804810b7c1e8
+hash: sha256:a9ef4e366800134ef693a74629401c28a4e3a0f3b63419daa848bc5b82ac6861
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
