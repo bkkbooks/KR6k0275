@@ -23,7 +23,7 @@ assets:
   - {seq: 1, filename: KR6k0275_001-G.yaml, hash: 'sha256:f46c0d74877dc186cc79f02cca6bff427f79169cca2ac57c9a25500d36116e15'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6k0275_000-G.markers.yaml, hash: 'sha256:41d1e6ea08c24ebb06df8ce2852fdb793c99fc208c7ea28d03495bf90efc46f2'}
-  - {seq: 1, role: markers, filename: assets/KR6k0275_001-G.markers.yaml, hash: 'sha256:c620a309ffe866f0b682adffc77e1b412880caecd70d2a44461c981b4435a61f'}
+  - {seq: 1, role: markers, filename: assets/KR6k0275_001-G.markers.yaml, hash: 'sha256:72ed20c19535d75f0ba8da18aaa89cf4ac115027ff1ab829e5262051bc050017'}
 table_of_contents:
 - ref:
     seq: 1
@@ -155,4 +155,4 @@ table_of_contents:
   label: 十
   type: mulu
   level: 1
-hash: sha256:47d21becb9f3171352deb326b73ef0674a3f0d44ff3d2da61038073a50520468
+hash: sha256:bbea9fb866bc93544379384c5fd5f87d6ead921882af11fa8697e986e5677ab7

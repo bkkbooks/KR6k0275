@@ -368,6 +368,7 @@ markers:
   - {type: line-break, offset: 452, content: '', id: KR6k0275_G_001-0455b16, ed: G, 'n': 0455b16}
   - {type: xml-element, offset: 452, content: '', id: pG104p0455b1601, name: p, role: open, attrs: {'xml:id': pG104p0455b1601}}
   - {type: punctuation, offset: 452, content: ▲, id: KR6k0275_G_001-bkkpn86}
+  - {type: 'voice:problem', offset: 452, length: 1428, id: KR6k0275_G_001-bkkvprob1, source: parens, bucket: body, code: expected-close, message: 'expected '')'' after ''▲'' at offset 452, got ''▲'' at offset 1880'}
   - {type: xml-element, offset: 453, content: '', id: pG104p0455b1601_end, name: p, role: close, attrs: {'xml:id': pG104p0455b1601}}
   - {type: xml-element, offset: 453, content: '', id: pG104p0455b1603, name: p, role: open, attrs: {'xml:id': pG104p0455b1603, style: 'margin-left:4em;', 'cb:place': inline}}
   - {type: punctuation, offset: 456, content: 、, id: KR6k0275_G_001-bkkpn87}
@@ -4046,4 +4047,4 @@ markers:
   - {type: xml-element, offset: 6827, content: '', id: KR6k0275_G_001-bkkxmlele19, name: byline, role: open, attrs: {'cb:type': other}}
   - {type: xml-element, offset: 6834, content: '', id: KR6k0275_G_001-bkkxmlele20, name: byline, role: close, attrs: {'cb:type': other}}
   back: []
-hash: sha256:c620a309ffe866f0b682adffc77e1b412880caecd70d2a44461c981b4435a61f
+hash: sha256:72ed20c19535d75f0ba8da18aaa89cf4ac115027ff1ab829e5262051bc050017
